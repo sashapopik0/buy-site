@@ -1,0 +1,17 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/cancel_style.css' %}">
+    <title>{{ page_name }}</title>
+</head>
+<body>
+    <div class="card">
+        <h1>❌ Оплата отменена</h1>
+        <p>Вы отменили процесс оплаты, деньги не были списаны.</p>
+        <a href="/">Вернуться на главную</a>
+    </div>
+</body>
+</html>

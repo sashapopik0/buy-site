@@ -1,0 +1,24 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/index_style.css' %}">
+    <title>{{ page_name }}</title>
+</head>
+<body>
+    <header>
+        <h1>Список товаров</h1>
+    </header>
+    <main>
+        {% for item in items_list %}
+            <a href="{% url 'get_item' item.id %}" class="card">
+                <h2>{{ item.name }}</h2>
+                <p>{{ item.description }}</p>
+                <p class="price">{{ item.price }}$</p>
+            </a>
+        {% endfor %}
+    </main>
+</body>
+</html>

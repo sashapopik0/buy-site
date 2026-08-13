@@ -1,0 +1,68 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    background-color: #f7f7f9;
+    color: #1a1a1a;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.card {
+    background-color: #ffffff;
+    border-radius: 16px;
+    padding: 32px;
+    max-width: 420px;
+    width: 100%;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+    text-align: left;
+}
+
+.card h1 {
+    font-size: 24px;
+    font-weight: 600;
+    margin-bottom: 12px;
+    color: #111;
+}
+
+.card p {
+    font-size: 15px;
+    color: #555;
+    margin-bottom: 8px;
+}
+
+.card p:nth-of-type(2) {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2f8f4e;
+    margin-top: 16px;
+    margin-bottom: 24px;
+}
+
+#btnBuy {
+    width: 100%;
+    padding: 14px 20px;
+    background-color: #635bff;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.15s ease;
+}
+
+#btnBuy:hover {
+    background-color: #4f47e0;
+}
+
+#btnBuy:active {
+    transform: scale(0.98);
+}

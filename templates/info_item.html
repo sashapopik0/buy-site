@@ -1,0 +1,33 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/item_style.css' %}">
+    <title>{{ page_name }}</title>
+</head>
+<body>
+    <div class="card">
+        <h1>
+            Товар: {{ item_name }}
+        </h1>
+        <p>
+            Описание: {{ item_description }}
+        </p>
+        <p>
+            Цена: {{ item_price }}$
+        </p>
+        <button id="btnBuy" type="button">Купить</button>
+    </div>
+    <script>
+        document.getElementById('btnBuy').addEventListener('click', () => {
+            fetch('/buy/{{item_id}}/')
+            .then(response => response.json())
+            .then(data => {
+                window.location.href = data.url; // stripe.redirectToCheckout(sessionId=session_id) устарела
+            });
+        })
+    </script>
+</body>
+</html>

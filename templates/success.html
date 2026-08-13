@@ -1,0 +1,20 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{% static 'css/success_style.css' %}">
+    <title>{{ page_name }}</title>
+</head>
+<body>
+    <div class="card">
+        <h1>✅ Оплата прошла успешно!</h1>
+        {% if customer_email %}
+            <p>Чек отправлен на: {{ customer_email }}</p>
+        {% endif %}
+        <p>Сумма: {{ amount_total }} {{ currency|upper }}</p>
+        <a href="/">Вернуться на главную</a>
+    </div>
+</body>
+</html>
